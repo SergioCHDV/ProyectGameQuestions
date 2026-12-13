@@ -1,0 +1,73 @@
+
+/* Configuración general */
+body {
+    background-color: #eef1f5;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Panel principal */
+nav {
+    background-color: #ffffff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+h1 {
+    color: #263238;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+nav::before {
+    content: "Pon a prueba tus conocimientos.";
+    display: block;
+    color: #687782;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Lista de navegación */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Separación entre opciones */
+li {
+    margin-bottom: 15px;
+}
+
+/* Enlaces */
+a {
+    display: block;
+    background-color: #2878d0;
+    color: #ffffff;
+
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+
+    padding: 14px;
+    border-radius: 8px;
+
+    transition: background-color 0.2s;
+}
+
+/* Efecto al pasar el cursor */
+a:hover {
+    background-color: #185ca8;
+}
