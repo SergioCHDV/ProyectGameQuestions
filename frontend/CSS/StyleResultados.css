@@ -1,0 +1,89 @@
+
+body {
+    background-color: #eef1f5;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+main {
+    background-color: #ffffff;
+    width: 450px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #263238;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #687782;
+    font-size: 16px;
+}
+
+.score-container {
+    background-color: #eef5fc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.score-container h2 {
+    color: #263238;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.score-container p {
+    color: #2878d0;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 10px 0 0;
+}
+
+
+
+.results-info {
+    color: #455a64;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.results-info p {
+    margin: 12px 0;
+}
+
+/* Botones */
+
+.results-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.results-buttons a {
+    background-color: #2878d0;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.results-buttons a:hover {
+    background-color: #185ca8;
+}
