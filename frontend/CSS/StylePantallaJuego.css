@@ -1,0 +1,124 @@
+
+
+body {
+    background-color: #eef1f5;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+main {
+    background-color: #ffffff;
+    width: 600px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #263238;
+    font-size: 25px;
+    margin: 0;
+}
+
+header a {
+    color: #2878d0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    color: #687782;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.progress-container {
+    background-color: #dce2e8;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    background-color: #2878d0;
+    width: 10%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+
+.question-container h2 {
+    color: #263238;
+    font-size: 21px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.question-container label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #cbd2d9;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #263238;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.question-container label:hover {
+    background-color: #eef5fc;
+    border-color: #2878d0;
+}
+
+
+.next-button-container {
+    margin-top: 25px;
+    text-align: right;
+}
+
+.next-button {
+    background-color: #2878d0;
+    color: #ffffff;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.next-button:hover {
+    background-color: #185ca8;
+}
